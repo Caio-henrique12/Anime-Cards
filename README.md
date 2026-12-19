@@ -1,57 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
+# 🎴 Anime Cards
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+Galeria interativa de cards de anime feita com HTML e CSS puro: ao passar o mouse, o card expande e ganha cor, enquanto os demais ficam em preto e branco.
 
-<body>
-    <div class="wrapper">
-        <div class="anime-card"><img src="" alt="pic1"></div>
-        <div class="anime-card"><img src="" alt="pic2"></div>
-        <div class="anime-card"><img src="" alt="pic3"></div>
-        <div class="anime-card"><img src="" alt="pic4"></div>
-    </div>
+## ✨ Efeitos
 
-</body>
+- Expansão suave do card em foco (`flex` + `transition`)
+- Imagens em escala de cinza que colorem no hover (`filter: grayscale`)
+- Layout centralizado e responsivo com Flexbox
 
-</html> 
-The code below use on CSS 
-*{
-    box-sizing: border-box;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-body{
-    min-height: 100vh;
-    background: #f2f2f2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.wrapper{
-    height: 330px;
-    width: 330px;
-    display: flex;
-    gap: 2px;
-}
-.anime-card{
-    height: 100%;
-    flex: 1;
-    cursor: pointer;
-    transition: 0.4s ease;
-}
-.anime-card img{
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-    border-radius: 20px;
-    filter: grayscale(1);
-}
-.anime-card:hover{
-    flex: 4;
-}
-.anime-card:hover img{
-    filter: grayscale(0);
+## 🛠️ Tecnologias
+
+- HTML5
+- CSS3 (Flexbox, transitions, filters)
+
+## ▶️ Como rodar
+
+Abra o `index.html` dentro da pasta `Anime Cards` em qualquer navegador.
+
+---
+
+Projeto de estudo de front-end — Caio Henrique
